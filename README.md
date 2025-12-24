@@ -109,20 +109,6 @@ const AppContext = createContext(defaultValue);
 const { theme, users, toggleTheme } = useAppContext();
 ```
 
-## 🚀 Деплоймент
-
-### Vercel
-```bash
-npm run build
-vercel --prod
-```
-
-### Netlify
-```bash
-npm run build
-netlify deploy --prod --dir=dist
-```
-
 ## 📝 Скрипти
 
 - `npm run dev` - запуск у режимі розробки
@@ -132,11 +118,11 @@ netlify deploy --prod --dir=dist
 
 ## 🌐 Демо
 
-Переглянути живу демо-версію: [Посилання на деплой]
+Переглянути живу демо-версію: [https://hw44.vercel.app]
 
 ## 👥 Автор
 
-Ваше ім'я - [GitHub профіль](https://github.com/your-username)
+[GitHub профіль](https://github.com/mihuilsu)
 
 ## 📄 Ліцензія
 
